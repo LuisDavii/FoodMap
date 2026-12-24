@@ -1,9 +1,3 @@
-Com certeza. Aqui está uma proposta completa e profissional de `README.md` para o seu projeto **FoodMap**, estruturada para portfólio e documentação técnica, sem emojis conforme solicitado.
-
-Você pode copiar e colar este conteúdo diretamente no arquivo `README.md` do seu repositório.
-
------
-
 # FoodMap - Gestão Nutricional Inteligente com Visão Computacional
 
 O **FoodMap** é uma aplicação móvel nativa para Android desenvolvida para facilitar o controle e monitoramento nutricional. O projeto integra uma arquitetura cliente-servidor robusta com recursos de Inteligência Artificial *on-device* para identificação automática de alimentos através da câmera do dispositivo.
